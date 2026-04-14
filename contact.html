@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact New Hope | Get in Touch</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <button class="logo" id="logo-btn" title="Click to view company profile">
+                <img src="photo_store/new_hope_logo.jpeg" alt="New Hope Logo">
+            </button>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+            <div class="mobile-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Logo Profile Modal -->
+    <div class="logo-modal" id="logo-modal">
+        <div class="logo-modal-content">
+            <button class="logo-modal-close" id="logo-modal-close" aria-label="Close profile">×</button>
+            <div class="logo-profile-container">
+                <img src="photo_store/new_hope_logo.jpeg" alt="New Hope Company Profile"/>
+                <div class="logo-profile-info">
+                    <h2>New Hope Software Solutions</h2>
+                    <p class="company-tagline">Leading software development company in Tanzania</p>
+                    <div class="company-details">
+                        <p><strong>Specialized In:</strong></p>
+                        <ul>
+                            <li>Web Application Development</li>
+                            <li>Mobile Apps (iOS & Android)</li>
+                            <li>Business Systems & ERP Solutions</li>
+                            <li>IT Solutions & Infrastructure</li>
+                            <li>Graphics & Branding Design</li>
+                            <li>System Maintenance & Support</li>
+                        </ul>
+                        <p class="mt-15"><strong>Location:</strong> Kariakoo, Dar es Salaam, Tanzania</p>
+                        <p><strong>Contact:</strong> <a href="tel:+255769147716">+255 769 147 716</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header fade-in">
+            <div class="container">
+                <h1>Get in Touch</h1>
+                <p>We'd Love to Hear From You. Let's Start Your Digital Journey</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section container fade-in">
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <div class="contact-form-box">
+                    <h2>Send us a Message</h2>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Your Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+255 XXX XXX XXX">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">Company Name</label>
+                            <input type="text" id="company" name="company" placeholder="Your Company">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Service Interested In *</label>
+                            <select id="service" name="service" required>
+                                <option value="">-- Select a Service --</option>
+                                <option value="web-development">Web Application Development</option>
+                                <option value="mobile-app">Mobile App Development</option>
+                                <option value="business-systems">Business Systems & ERP</option>
+                                <option value="it-solutions">IT Solutions & Infrastructure</option>
+                                <option value="graphics-design">Graphics & Branding Design</option>
+                                <option value="system-maintenance">System Maintenance & Support</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required placeholder="Tell us about your project and requirements..." rows="6"></textarea>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="privacy" name="privacy" required>
+                            <label for="privacy">I agree to the privacy policy and terms of service</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold" style="width: 100%;">Send Message</button>
+                        <p class="form-note">We'll get back to you within 24 hours.</p>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info-box">
+                    <h2>Contact Information</h2>
+
+                    <div class="info-item">
+                        <h4 style="color: var(--gold);">Phone</h4>
+                        <p><a href="tel:+255769147716">+255 769 147 716</a></p>
+                        <p style="font-size: 0.9rem; color: var(--gray-dark);">Available Mon-Sat</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4 style="color: var(--gold);">Email</h4>
+                        <p><a href="mailto:info@newhope.com">info@newhope.com</a></p>
+                        <p style="font-size: 0.9rem; color: var(--gray-dark);">Response within 24 hours</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4 style="color: var(--gold);">Location</h4>
+                        <p>Kariakoo, Dar es Salaam, Tanzania</p>
+                        <p style="font-size: 0.9rem; color: var(--gray-dark);">East Africa's Tech Hub</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4 style="color: var(--gold);">Business Hours</h4>
+                        <p><strong>Monday - Friday:</strong> 8:00 AM - 6:00 PM</p>
+                        <p><strong>Saturday:</strong> 9:00 AM - 2:00 PM</p>
+                        <p><strong>Sunday:</strong> Closed</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4 style="color: var(--gold);">Why Reach Out?</h4>
+                        <ul style="list-style: disc; margin-left: 20px; color: var(--gray-dark);">
+                            <li>Project inquiries</li>
+                            <li>Technical consultations</li>
+                            <li>Partnership opportunities</li>
+                            <li>Support requests</li>
+                            <li>General questions</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section fade-in bg-light">
+            <div class="container">
+                <h2 class="text-center mb-40">Frequently Asked Questions</h2>
+                <div class="grid-2">
+                    <div class="faq-item">
+                        <h4>What's your typical project timeline?</h4>
+                        <p>Project timelines vary based on complexity and scope. Simple projects may take 4-6 weeks, while enterprise systems can take 3-6 months. We'll provide a detailed timeline during the planning phase.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>Do you provide ongoing support?</h4>
+                        <p>Yes! We offer comprehensive support packages ranging from standard business hours to 24/7/365 enterprise support. We ensure your systems run smoothly long after deployment.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>How much does a project cost?</h4>
+                        <p>Pricing depends on project scope, complexity, and requirements. We offer flexible engagement models: fixed-price, time-and-materials, or retainer-based. Contact us for a personalized quote.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>Do you work with startups?</h4>
+                        <p>Absolutely! We work with startups, SMEs, and enterprises. We understand startup challenges and offer flexible, cost-effective solutions to help you launch and scale your business.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>What technologies do you use?</h4>
+                        <p>We use industry-leading technologies: React, Vue.js, Node.js, Python, Flutter, React Native, PostgreSQL, MongoDB, AWS, and Azure. We choose the best tech for each project's needs.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h4>Can you migrate from existing systems?</h4>
+                        <p>Yes, we specialize in smooth migrations from legacy systems. We ensure data integrity, minimal downtime, and complete staff training during the transition process.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Banner -->
+        <section class="section cta-banner fade-in">
+            <div class="container">
+                <h2>Ready to Partner With New Hope?</h2>
+                <p>Let's start your digital transformation journey today. Fill the form above or reach out directly.</p>
+                <div class="cta-contact-info mt-20">
+                    <p><strong>Quick Call:</strong> <a href="tel:+255769147716">+255 769 147 716</a></p>
+                    <p><strong>Quick Email:</strong> <a href="mailto:info@newhope.com">info@newhope.com</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <div class="footer-logo">
+                    <img src="photo_store/new_hope_logo.jpeg" alt="New Hope Logo">
+                </div>
+                <p class="mt-20">Empowering Tanzanian and East African businesses with innovative software solutions since 2024.</p>
+                <p class="mt-15"><strong>Technology Stack:</strong> React, Vue.js, Node.js, Python, Flutter, React Native, PostgreSQL, MongoDB, AWS, Azure</p>
+            </div>
+            <div class="footer-links">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html">Web Development</a></li>
+                    <li><a href="services.html">Mobile Apps</a></li>
+                    <li><a href="services.html">Business Systems</a></li>
+                    <li><a href="services.html">ERP Solutions</a></li>
+                    <li><a href="services.html">IT Solutions</a></li>
+                    <li><a href="services.html">Graphics Design</a></li>
+                    <li><a href="services.html">System Maintenance</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Information</h4>
+                <p><strong>Phone:</strong> <a href="tel:+255797278592">+255 797 278 592</a></p>
+                <p><strong>Email:</strong> <a href="mailto:info@newhope.com">info@newhope.com</a></p>
+                <p><strong>Location:</strong><br>Dar es Salaam, Tanzania</p>
+                <p><strong>Hours:</strong><br>Mon - Fri: 8:00 AM - 6:00 PM<br>Sat: 9:00 AM - 2:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 New Hope Software Solutions. All rights reserved. | Headquarters in Tanzania</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

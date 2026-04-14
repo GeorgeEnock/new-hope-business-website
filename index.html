@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Hope | Mobile Apps, Web Development & ERP Solutions in Tanzania</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <button class="logo" id="logo-btn" title="Click to view company profile">
+                <img src="photo_store/new_hope_logo.jpeg" alt="New Hope Logo">
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="mobile-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Logo Profile Modal -->
+    <div class="logo-modal" id="logo-modal">
+        <div class="logo-modal-content">
+            <button class="logo-modal-close" id="logo-modal-close" aria-label="Close profile">×</button>
+            <div class="logo-profile-container">
+                <img src="photo_store/new_hope_logo.jpeg" alt="New Hope Company Profile"/>
+                <div class="logo-profile-info">
+                    <h2>New Hope Software Solutions</h2>
+                    <p class="company-tagline">Leading software development company in Tanzania</p>
+                    <div class="company-details">
+                        <p><strong>Specialized In:</strong></p>
+                        <ul>
+                            <li>Web Application Development</li>
+                            <li>Mobile Apps (iOS & Android)</li>
+                            <li>Business Systems & ERP Solutions</li>
+                            <li>IT Solutions & Infrastructure</li>
+                            <li>Graphics & Branding Design</li>
+                            <li>System Maintenance & Support</li>
+                        </ul>
+                        <p class="mt-15"><strong>Location:</strong> Kariakoo, Dar es Salaam, Tanzania</p>
+                        <p><strong>Contact:</strong> <a href="tel:+255769147716">+255 769 147 716</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero fade-in">
+            <div class="hero-content">
+                <h1>Innovative Software Solutions for <span class="gold-text">Modern Businesses</span></h1>
+                <p>New Hope delivers cutting-edge web applications, mobile apps, business systems, ERP solutions, IT infrastructure, and professional graphics design services tailored for African businesses. Transforming your digital vision into powerful, scalable technology with stunning visuals.</p>
+                <div class="hero-btns">
+                    <a href="#services" class="btn btn-gold">Explore Services</a>
+                    <a href="#contact" class="btn btn-outline">Schedule Demo</a>
+                </div>
+            </div>
+
+            <!-- Hero Navigation Controls -->
+            <button class="hero-nav hero-nav-prev" id="hero-prev" title="Previous image" aria-label="Previous image">
+                <span>&lt;</span>
+            </button>
+            <button class="hero-nav hero-nav-next" id="hero-next" title="Next image" aria-label="Next image">
+                <span>&gt;</span>
+            </button>
+
+            <!-- Image Indicator Dots -->
+            <div class="hero-indicators">
+                <button class="indicator-dot active" data-index="0" aria-label="Image 1"></button>
+                <button class="indicator-dot" data-index="1" aria-label="Image 2"></button>
+                <button class="indicator-dot" data-index="2" aria-label="Image 3"></button>
+                <button class="indicator-dot" data-index="3" aria-label="Image 4"></button>
+                <button class="indicator-dot" data-index="4" aria-label="Image 5"></button>
+                <button class="indicator-dot" data-index="5" aria-label="Image 6"></button>
+                <button class="indicator-dot" data-index="6" aria-label="Image 7"></button>
+            </div>
+        </section>
+
+        <!-- Value Proposition -->
+        <section class="section container text-center fade-in">
+            <h2>Why Choose New Hope?</h2>
+            <div class="grid-3">
+                <div class="value-item">
+                    <h3 class="gold-text">🚀 Expert Team</h3>
+                    <p>20+ experienced developers, designers, and IT professionals dedicated to your success.</p>
+                </div>
+                <div class="value-item">
+                    <h3 class="gold-text">💡 Proven Results</h3>
+                    <p>50+ projects delivered for 40+ clients with 100% satisfaction rate since 2024.</p>
+                </div>
+                <div class="value-item">
+                    <h3 class="gold-text">🌍 Local Expertise</h3>
+                    <p>Tanzania-based with deep understanding of African market and business landscapes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Quick Overview -->
+        <section id="services" class="section fade-in bg-light">
+            <div class="container">
+                <h2 class="text-center mb-40">Our Services</h2>
+                <p class="text-center" style="max-width: 700px; margin: 0 auto 40px; color: var(--gray-dark);">
+                    We provide comprehensive digital solutions tailored to your business needs. Click on any service to learn more details, or contact us for a consultation.
+                </p>
+                <div class="grid-2">
+                    <div class="service-card-home">
+                        <div class="service-card-icon">💻</div>
+                        <h3>Web Applications</h3>
+                        <p>Modern, responsive web apps built with React, Vue.js, and Node.js. E-commerce, SaaS, dashboards, and more.</p>
+                        <a href="services.html#web-dev" class="service-link">Learn More →</a>
+                    </div>
+                    <div class="service-card-home">
+                        <div class="service-card-icon">📱</div>
+                        <h3>Mobile Applications</h3>
+                        <p>Native iOS/Android and cross-platform mobile apps using React Native and Flutter. Available offline.</p>
+                        <a href="services.html#mobile" class="service-link">Learn More →</a>
+                    </div>
+                    <div class="service-card-home">
+                        <div class="service-card-icon">⚙️</div>
+                        <h3>Business Systems & ERP</h3>
+                        <p>Streamline operations with custom ERP solutions for accounting, inventory, HR, and supply chain.</p>
+                        <a href="services.html#erp" class="service-link">Learn More →</a>
+                    </div>
+                    <div class="service-card-home">
+                        <div class="service-card-icon">🔒</div>
+                        <h3>IT Infrastructure</h3>
+                        <p>Cloud setup, cybersecurity, network management, and 24/7 technical support for your business.</p>
+                        <a href="services.html#it-solutions" class="service-link">Learn More →</a>
+                    </div>
+                    <div class="service-card-home">
+                        <div class="service-card-icon">🎨</div>
+                        <h3>Graphics & Design</h3>
+                        <p>Professional logo design, branding, UI/UX, and marketing materials that stand out.</p>
+                        <a href="services.html#design" class="service-link">Learn More →</a>
+                    </div>
+                    <div class="service-card-home">
+                        <div class="service-card-icon">🛠️</div>
+                        <h3>Maintenance & Support</h3>
+                        <p>Ongoing system monitoring, bug fixes, updates, and optimization to keep systems running smoothly.</p>
+                        <a href="services.html#support" class="service-link">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section container text-center fade-in">
+            <h2>Ready to Transform Your Business?</h2>
+            <p style="max-width: 700px; margin: 0 auto 30px; color: var(--gray-dark); font-size: 1.1rem;">
+                Let's discuss how New Hope can help you achieve your digital goals. Get in touch with our team today.
+            </p>
+            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <a href="about.html" class="btn btn-outline">Learn About Us</a>
+                <a href="services.html" class="btn btn-gold">View All Services</a>
+                <a href="contact.html" class="btn btn-gold">Get Started Today</a>
+            </div>
+        </section>
+                    <div class="reason-number">6</div>
+                    <h4>Security First</h4>
+                    <p>Enterprise-level security, data protection, and compliance with international standards.</p>
+                </div>
+            </div>
+        </section>
+        <section class="section cta-banner fade-in" id="contact">
+            <div class="container">
+                <h2>Ready to Transform Your Business?</h2>
+                <p>Let's discuss your software development needs and build a solution that drives real business growth.</p>
+                <div class="cta-contact-info mt-20">
+                    <p><strong>Call us:</strong> <a href="tel:+255769147716">+255 769 147 716</a></p>
+                    <p><strong>Email:</strong> <a href="mailto:info@newhope.com">info@newhope.com</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <div class="footer-logo">
+                    <img src="photo_store/new_hope_logo.jpeg" alt="New Hope Logo">
+                </div>
+                <p class="mt-20">Empowering Tanzanian and East African businesses with innovative software solutions since 2024.</p>
+                <p class="mt-15"><strong>Technology Stack:</strong> React, Vue.js, Node.js, Python, Flutter, React Native, PostgreSQL, MongoDB, AWS, Azure</p>
+            </div>
+            <div class="footer-links">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Web Development</a></li>
+                    <li><a href="#services">Mobile Apps</a></li>
+                    <li><a href="#services">Business Systems</a></li>
+                    <li><a href="#services">ERP Solutions</a></li>
+                    <li><a href="#services">IT Solutions</a></li>
+                    <li><a href="#services">Graphics Design</a></li>
+                    <li><a href="#services">System Maintenance</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Information</h4>
+                <p><strong>Phone:</strong> <a href="tel:+255797278592">+255 797 278 592</a></p>
+                <p><strong>Email:</strong> <a href="mailto:info@newhope.com">info@newhope.com</a></p>
+                <p><strong>Location:</strong><br>Dar es Salaam, Tanzania</p>
+                <p><strong>Hours:</strong><br>Mon - Fri: 8:00 AM - 6:00 PM<br>Sat: 9:00 AM - 2:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 New Hope Software Solutions. All rights reserved. | Headquarters in Tanzania</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
